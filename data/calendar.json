@@ -1370,35 +1370,37 @@
     "serialId": "VID-039",
     "scheduledDate": "2026-11-13",
     "slot": 3,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your spine had a built-in backup battery pack?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 18.46,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.58,
         "visualAction": "Spinal column replaced with modular solid-state lithium-ceramic battery cylindrical segments.",
-        "spokenLine": "Replace your spinal vertebrae with modular solid-state lithium-ceramic battery cells.",
+        "spokenLine": "Swap your spinal vertebrae for stacked solid-state lithium-ceramic battery cells wrapped in titanium.",
         "sfxCue": "Battery cell click"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 6.25,
         "visualAction": "Character running out of cybernetic power; spine battery engages, glowing bright blue to restore energy.",
-        "spokenLine": "Store enough reserve electrical energy to keep all your cybernetic implants running for a month.",
+        "spokenLine": "Store enough reserve power to run every cybernetic implant in your body for thirty straight days.",
         "sfxCue": "Power surge hum"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 5.63,
         "visualAction": "Inductive wireless charging pad held against back; battery bars refill rapidly on HUD.",
-        "spokenLine": "Recharge your entire body overnight using a wireless induction pad placed against your back.",
+        "spokenLine": "Lean back against a wireless induction pad overnight and wake up fully recharged.",
         "sfxCue": "Induction charge chime"
       }
     ],
     "title": "What if your spine had a built-in backup battery pack?",
     "scheduledTime": "18:00",
-    "slotName": "Evening"
+    "slotName": "Evening",
+    "audioVoiceoverPath": "audio/VID-039.mp3",
+    "renderedAt": "2026-11-30T12:12:36.166Z"
   },
   {
     "serialId": "VID-040",
