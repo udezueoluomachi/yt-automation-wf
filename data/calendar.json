@@ -1406,35 +1406,37 @@
     "serialId": "VID-040",
     "scheduledDate": "2026-11-14",
     "slot": 1,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your eyes had polarized anti-glare shutter lenses?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.5,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.51,
         "visualAction": "Eyeball surface layered with liquid crystal polarization film connected to optic nerve sensors.",
-        "spokenLine": "Layer your eye corneas with liquid crystal polarization shutter films.",
+        "spokenLine": "Layer your corneas with electrochromic liquid crystal shutter lenses wired directly to your optic nerves.",
         "sfxCue": "Liquid crystal shift"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 7.44,
         "visualAction": "Staring directly into a blazing welding arc or flashbang grenade; lenses darken instantly to absolute black.",
-        "spokenLine": "Shutter films darken in microseconds when hit with blinding flashes or intense welding arcs.",
+        "spokenLine": "Look straight into a blinding magnesium flash or industrial welding torch as microsecond shuttering snaps pitch black.",
         "sfxCue": "Rapid shutter snap"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 5.55,
         "visualAction": "Vision clearing instantly with zero retinal damage or temporary blindness.",
-        "spokenLine": "Protect your vision permanently from sun glare, flashbangs, and laser blindness.",
+        "spokenLine": "Snap open instantly without a split-second of retinal damage, glare, or blinding afterimages.",
         "sfxCue": "Crystal clear chime"
       }
     ],
     "title": "What if your eyes had polarized anti-glare shutter lenses?",
     "scheduledTime": "08:00",
-    "slotName": "Morning"
+    "slotName": "Morning",
+    "audioVoiceoverPath": "audio/VID-040.mp3",
+    "renderedAt": "2026-12-01T21:58:57.406Z"
   },
   {
     "serialId": "VID-041",
