@@ -1550,35 +1550,37 @@
     "serialId": "VID-044",
     "scheduledDate": "2026-11-15",
     "slot": 2,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your heart had a manual backup hand pump valve?",
-    "targetDurationSeconds": 27,
+    "targetDurationSeconds": 19.5,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.31,
         "visualAction": "Chest wall featuring a discreet mechanical titanium priming lever connected to the aorta.",
-        "spokenLine": "Install a mechanical titanium emergency priming lever on your left chest wall.",
+        "spokenLine": "Mount a sleek titanium priming lever right on your left chest wall linked directly to your main aortic valve.",
         "sfxCue": "Mechanical lever click"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 9,
+        "durationSeconds": 7.21,
         "visualAction": "Simulated electronic heart failure; character pumps the chest lever manually to keep blood flowing.",
-        "spokenLine": "If electronic systems fail, pump the lever by hand to keep your blood circulating manually.",
+        "spokenLine": "If an electromagnetic pulse knocks out your electronic heart, pump the lever by hand to force oxygenated blood through your arteries.",
         "sfxCue": "Manual pump whoosh"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 5.98,
         "visualAction": "Primary turbine restarting successfully as lever folds flush back into skin recess.",
-        "spokenLine": "A foolproof mechanical backup for the ultimate survivalist machine.",
+        "spokenLine": "Keep yourself alive until the primary turbine spins back up and the titanium handle folds flush into your chest.",
         "sfxCue": "Engine restart chime"
       }
     ],
     "title": "What if your heart had a manual backup hand pump valve?",
     "scheduledTime": "13:00",
-    "slotName": "Afternoon"
+    "slotName": "Afternoon",
+    "audioVoiceoverPath": "audio/VID-044.mp3",
+    "renderedAt": "2026-12-03T17:20:55.772Z"
   },
   {
     "serialId": "VID-045",
