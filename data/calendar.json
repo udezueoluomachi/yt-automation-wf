@@ -1514,35 +1514,37 @@
     "serialId": "VID-043",
     "scheduledDate": "2026-11-15",
     "slot": 1,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your hands had built-in Geiger counter radiation sensors?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.52,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 5.93,
         "visualAction": "Palm skin revealing a miniature Geiger-Muller radiation detection tube wired to tactile nerve endings.",
-        "spokenLine": "Embed a miniature Geiger-Muller radiation sensor tube into the palm of your hand.",
+        "spokenLine": "Embed a miniature Geiger-Muller radiation sensor tube inside your palm wired directly to your tactile nerves.",
         "sfxCue": "Geiger counter tick"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 7.36,
         "visualAction": "Placing hand near a barrel of toxic waste; Geiger counter clicks rapidly and HUD flashes red warning.",
-        "spokenLine": "Detect invisible radioactive fallout and gamma rays with rapid audio clicks and visual warnings.",
+        "spokenLine": "Hold your hand near invisible radioactive fallout and feel rapid buzzing pulses as a red holographic hazard gauge flares across your skin.",
         "sfxCue": "Rapid Geiger click alarm"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 6.23,
         "visualAction": "Pulling hand away as warning stops, palm skin sealing back flush.",
-        "spokenLine": "Never walk blindly into nuclear contamination zones ever again.",
+        "spokenLine": "Pull back to safety as the ticking dies down and your synthetic palm seals flush, keeping you out of nuclear zones forever.",
         "sfxCue": "Safe zone chime"
       }
     ],
     "title": "What if your hands had built-in Geiger counter radiation sensors?",
     "scheduledTime": "08:00",
-    "slotName": "Morning"
+    "slotName": "Morning",
+    "audioVoiceoverPath": "audio/VID-043.mp3",
+    "renderedAt": "2026-12-03T12:13:01.097Z"
   },
   {
     "serialId": "VID-044",
