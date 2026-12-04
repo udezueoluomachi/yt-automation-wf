@@ -1586,35 +1586,37 @@
     "serialId": "VID-045",
     "scheduledDate": "2026-11-15",
     "slot": 3,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your feet had heated thermal copper soles?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.51,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.21,
         "visualAction": "Sole bones embedded with micro-channel copper heating coils powered by metabolic battery.",
-        "spokenLine": "Weave micro-channel copper thermal heating coils through the sole bones of your feet.",
+        "spokenLine": "Weave micro-channel copper heating coils beneath the bones of your soles powered by a compact metabolic battery.",
         "sfxCue": "Thermal coil warm hum"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 6.93,
         "visualAction": "Character walking barefoot across snow and ice while thermal heat radiates warmly from their feet.",
-        "spokenLine": "Walk comfortably across freezing snow and ice barefoot while your soles stay at cozy body temperature.",
+        "spokenLine": "Walk barefoot across freezing snow and jagged ice as glowing radiant warmth melts every footprint on contact.",
         "sfxCue": "Snow melt sizzle"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 6.37,
         "visualAction": "Flipping temperature control switch on ankle; soles cool down instantly in desert heat.",
-        "spokenLine": "Switch to cooling mode in the desert to keep your feet refreshed during long hikes.",
+        "spokenLine": "Flip a tiny thermoelectric switch on your ankle to reverse the flow and chill your soles across scorching desert sand.",
         "sfxCue": "Cooling cycle chime"
       }
     ],
     "title": "What if your feet had heated thermal copper soles?",
     "scheduledTime": "18:00",
-    "slotName": "Evening"
+    "slotName": "Evening",
+    "audioVoiceoverPath": "audio/VID-045.mp3",
+    "renderedAt": "2026-12-04T17:12:30.068Z"
   },
   {
     "serialId": "VID-046",
