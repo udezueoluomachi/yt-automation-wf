@@ -1622,35 +1622,37 @@
     "serialId": "VID-046",
     "scheduledDate": "2026-11-16",
     "slot": 1,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your shoulders had magnetic weapon holsters?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.52,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.17,
         "visualAction": "Upper back shoulder blades fitted with high-power rare-earth electromagnet attachment plates.",
-        "spokenLine": "Embed high-power rare-earth electromagnet plates across both shoulder blades.",
+        "spokenLine": "Anchor high-powered rare-earth electromagnet plates directly across both shoulder blades beneath your synthetic skin.",
         "sfxCue": "Electromagnet charge hum"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 8.09,
         "visualAction": "Tossing a steel rifle over the shoulder where it snaps magnetically and securely into place instantly.",
-        "spokenLine": "Snap steel rifles, swords, and tools onto your back magnetically without straps or holsters.",
+        "spokenLine": "Toss heavy steel tools, titanium blades, or sci-fi gear over your shoulder and watch them snap magnetically flush with zero straps.",
         "sfxCue": "Magnetic snap lock"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 5.26,
         "visualAction": "Reaching back and pulling weapon free instantly with a mental polarity reversal.",
-        "spokenLine": "Release weapons into your hands with a simple thought and magnetic polarity reversal.",
+        "spokenLine": "Trigger a neural polarity flip to repel the gear straight into your waiting palm in a split second.",
         "sfxCue": "Polarity switch click"
       }
     ],
     "title": "What if your shoulders had magnetic weapon holsters?",
     "scheduledTime": "08:00",
-    "slotName": "Morning"
+    "slotName": "Morning",
+    "audioVoiceoverPath": "audio/VID-046.mp3",
+    "renderedAt": "2026-12-07T21:14:39.046Z"
   },
   {
     "serialId": "VID-047",
