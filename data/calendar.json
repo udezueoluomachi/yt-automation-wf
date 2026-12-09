@@ -1730,35 +1730,37 @@
     "serialId": "VID-049",
     "scheduledDate": "2026-11-17",
     "slot": 1,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your eyes had microscopic macro lens attachments?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.52,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.85,
         "visualAction": "Eye lenses flipping down sliding sapphire macro glass elements over natural pupils.",
-        "spokenLine": "Flip down hundred-times magnification macro glass elements over your eye lenses.",
+        "spokenLine": "Slide multi-layered sapphire macro lenses straight down from your brow bone to lock over your pupils at one-hundred-times magnification.",
         "sfxCue": "Lens flip click"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 7.59,
         "visualAction": "Extreme close-up view of a microchip circuit board, seeing individual solder joints and electron paths.",
-        "spokenLine": "Examine microchips, cellular structures, and bacteria at a microscopic cellular level.",
+        "spokenLine": "Lean in over any silicon microchip to inspect microscopic solder joints, pulsing electron pathways, and single living cells with zero blur.",
         "sfxCue": "Microscope focus whir"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 5.08,
         "visualAction": "Lenses retracting smoothly back into orbital sockets with a clean snap.",
-        "spokenLine": "Retract the macro lenses instantly to return to normal wide-angle vision.",
+        "spokenLine": "Blink once to snap the sapphire glass stacks back inside your orbital sockets and return instantly to wide-angle vision.",
         "sfxCue": "Lens retract snap"
       }
     ],
     "title": "What if your eyes had microscopic macro lens attachments?",
     "scheduledTime": "08:00",
-    "slotName": "Morning"
+    "slotName": "Morning",
+    "audioVoiceoverPath": "audio/VID-049.mp3",
+    "renderedAt": "2026-12-09T18:22:39.030Z"
   },
   {
     "serialId": "VID-050",
