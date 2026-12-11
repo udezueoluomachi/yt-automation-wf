@@ -1838,35 +1838,37 @@
     "serialId": "VID-052",
     "scheduledDate": "2026-11-18",
     "slot": 1,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your fingers had built-in voltage multimeters?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.51,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.45,
         "visualAction": "Fingertips embedded with gold probe contact points wired to a digital voltage reader chip.",
-        "spokenLine": "Embed gold electrical probe contacts into the tips of your thumb and index finger.",
+        "spokenLine": "Embed gold probe contacts into your thumb and index fingertips, wired to a micro-multimeter chip inside your knuckle.",
         "sfxCue": "Probe contact beep"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 6.95,
         "visualAction": "Touching fingers to live electrical wires; voltage and amperage readouts appear in HUD vision.",
-        "spokenLine": "Touch live wires to measure voltage, resistance, and current instantly with digital readouts.",
+        "spokenLine": "Pinch any live wire or circuit board to instantly measure exact voltage, resistance, and amperage on a glowing digital readout.",
         "sfxCue": "Multimeter beep tone"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 6.11,
         "visualAction": "Insulating bio-coating sealing fingers safely to prevent any accidental electric shocks.",
-        "spokenLine": "Built-in circuit isolation protects your nervous system from dangerous electrical feedback.",
+        "spokenLine": "Ceramic-polymer insulation shields your nerves and trips an internal micro-breaker before any dangerous current can ever shock your hand.",
         "sfxCue": "Safety isolation click"
       }
     ],
     "title": "What if your fingers had built-in voltage multimeters?",
     "scheduledTime": "08:00",
-    "slotName": "Morning"
+    "slotName": "Morning",
+    "audioVoiceoverPath": "audio/VID-052.mp3",
+    "renderedAt": "2026-12-11T20:11:37.930Z"
   },
   {
     "serialId": "VID-053",
