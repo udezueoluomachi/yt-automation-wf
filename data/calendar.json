@@ -1802,35 +1802,37 @@
     "serialId": "VID-051",
     "scheduledDate": "2026-11-17",
     "slot": 3,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your neck had a built-in oxygen rebreather mask?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.51,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 4.83,
         "visualAction": "Collarbone area opening to deploy a folding neoprene mask connected to internal air scrubbers.",
-        "spokenLine": "Conceal a folding chemical rebreather mask inside your collarbone chamber.",
+        "spokenLine": "Conceal a folded neoprene rebreather mask inside a sealed titanium chamber right beneath your collarbone.",
         "sfxCue": "Mask deployment click"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 7.6,
         "visualAction": "Mask sliding up over mouth and nose automatically in a smoke-filled burning building.",
-        "spokenLine": "Deploys automatically over your face in seconds when toxic smoke or gas is detected.",
+        "spokenLine": "Step into dense toxic smoke or hazardous gas as chemical sensors trigger the mask to glide up and vacuum-seal over your mouth and nose in under a second.",
         "sfxCue": "Seal lock hiss"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 7.08,
         "visualAction": "Scrubber recycling exhaled carbon dioxide back into fresh oxygen continuously.",
-        "spokenLine": "Chemical scrubbers recycle your exhaled breath into fresh breathable oxygen indefinitely.",
+        "spokenLine": "Internal soda-lime scrubber cartridges continuously strip carbon dioxide from your exhaled breath and pump pure fresh oxygen right back into your lungs.",
         "sfxCue": "Scrubber filter hum"
       }
     ],
     "title": "What if your neck had a built-in oxygen rebreather mask?",
     "scheduledTime": "18:00",
-    "slotName": "Evening"
+    "slotName": "Evening",
+    "audioVoiceoverPath": "audio/VID-051.mp3",
+    "renderedAt": "2026-12-11T16:31:06.076Z"
   },
   {
     "serialId": "VID-052",
