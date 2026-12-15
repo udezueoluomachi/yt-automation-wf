@@ -1874,35 +1874,37 @@
     "serialId": "VID-053",
     "scheduledDate": "2026-11-18",
     "slot": 2,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your calves had emergency parachute packs?",
-    "targetDurationSeconds": 27,
+    "targetDurationSeconds": 19.51,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.84,
         "visualAction": "Calf muscle housings opening to reveal compressed ballistic nylon parachute canopies.",
-        "spokenLine": "Stow compressed ballistic nylon emergency parachutes inside both calf muscle housings.",
+        "spokenLine": "Stow twin ultra-compressed ballistic nylon parachute canopies inside hinged titanium chambers built right into the backs of your calves.",
         "sfxCue": "Canopy pack compression"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 9,
+        "durationSeconds": 6.55,
         "visualAction": "Falling from an aircraft; deployment rockets shoot parachutes out from calves, slowing descent instantly.",
-        "spokenLine": "Rocket-deployed canopies deploy instantly during a fall to guarantee a safe landing from any height.",
+        "spokenLine": "During a high-altitude fall, miniature pyrotechnic thrusters blast both canopies straight out and snap you into a smooth, controlled glide.",
         "sfxCue": "Rocket deployment snap"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 6.12,
         "visualAction": "Releasing canopies upon landing as fabric packs neatly back into calf compartments.",
-        "spokenLine": "Pack canopies away easily for reuse after every emergency jump.",
+        "spokenLine": "Once your feet touch down, motorized Kevlar winches vacuum-reel the entire nylon fabric neatly back inside for instant reuse.",
         "sfxCue": "Latch lock click"
       }
     ],
     "title": "What if your calves had emergency parachute packs?",
     "scheduledTime": "13:00",
-    "slotName": "Afternoon"
+    "slotName": "Afternoon",
+    "audioVoiceoverPath": "audio/VID-053.mp3",
+    "renderedAt": "2026-12-15T16:10:30.485Z"
   },
   {
     "serialId": "VID-054",
