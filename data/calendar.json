@@ -1910,35 +1910,37 @@
     "serialId": "VID-054",
     "scheduledDate": "2026-11-18",
     "slot": 3,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your skull had a built-in laser rangefinder?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.51,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.17,
         "visualAction": "Glabella forehead bone fitted with a pulsed infrared laser rangefinder diode.",
-        "spokenLine": "Install a pulsed infrared laser rangefinder diode directly between your eyebrows.",
+        "spokenLine": "Recess a pulsed infrared laser rangefinder diode directly into the brow bone of your skull right between your eyes.",
         "sfxCue": "Infrared emitter pulse"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 6.75,
         "visualAction": "Looking at a distant mountain peak; exact distance in yards and wind speed float in HUD view.",
-        "spokenLine": "Calculate precise distances, object heights, and trajectories instantly down to the millimeter.",
+        "spokenLine": "Glance at any distant mountain peak or building to calculate exact distance, elevation, and trajectory down to the single millimeter.",
         "sfxCue": "Laser calculation beep"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 6.59,
         "visualAction": "Emitter sliding flush behind skin flap with zero visible trace.",
-        "spokenLine": "Completely hidden behind invisible skin micro-shutter windows.",
+        "spokenLine": "When you look away, twin synthetic micro-shutters slide flush across the crystal lens, concealing the entire module without a trace.",
         "sfxCue": "Shutter close click"
       }
     ],
     "title": "What if your skull had a built-in laser rangefinder?",
     "scheduledTime": "18:00",
-    "slotName": "Evening"
+    "slotName": "Evening",
+    "audioVoiceoverPath": "audio/VID-054.mp3",
+    "renderedAt": "2026-12-16T12:11:48.850Z"
   },
   {
     "serialId": "VID-055",
