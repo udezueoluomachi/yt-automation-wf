@@ -1982,35 +1982,37 @@
     "serialId": "VID-056",
     "scheduledDate": "2026-11-19",
     "slot": 2,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your teeth had built-in diamond glass cutters?",
-    "targetDurationSeconds": 27,
+    "targetDurationSeconds": 19.51,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 6.23,
         "visualAction": "Canine teeth embedded with industrial synthetic diamond cutting edges on the tips.",
-        "spokenLine": "Embed industrial synthetic diamond cutting edges onto your canine teeth.",
+        "spokenLine": "Mount faceted synthetic diamond cutting tips onto the ends of your upper and lower canine teeth, anchored inside titanium root sockets.",
         "sfxCue": "Diamond edge polish"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 9,
+        "durationSeconds": 6.91,
         "visualAction": "Biting down on a thick glass window and scoring a clean circle, popping the glass out effortlessly.",
-        "spokenLine": "Score and cut through thick bulletproof glass windows with a single bite.",
+        "spokenLine": "Press a diamond tip against thick reinforced glass and trace a clean circle, scoring a razor-sharp fracture line that pops out effortlessly.",
         "sfxCue": "Glass score and snap"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 6.37,
         "visualAction": "Retracting diamond tips slightly into gums to prevent accidental tongue cuts.",
-        "spokenLine": "Retract diamond edges into gum sleeves safely when you are eating normal meals.",
+        "spokenLine": "When chewing normal food, micro-actuators smoothly retract the diamond blades inside protective polymer sleeves so your tongue stays completely safe.",
         "sfxCue": "Gum sleeve slide click"
       }
     ],
     "title": "What if your teeth had built-in diamond glass cutters?",
     "scheduledTime": "13:00",
-    "slotName": "Afternoon"
+    "slotName": "Afternoon",
+    "audioVoiceoverPath": "audio/VID-056.mp3",
+    "renderedAt": "2026-12-17T20:25:34.726Z"
   },
   {
     "serialId": "VID-057",
