@@ -1946,35 +1946,37 @@
     "serialId": "VID-055",
     "scheduledDate": "2026-11-19",
     "slot": 1,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your hips had heavy-duty shock-absorbing leaf springs?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.5,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 5.42,
         "visualAction": "Pelvis and hip joints reinforced with curved titanium leaf spring suspension brackets.",
-        "spokenLine": "Reinforce your pelvis and hip joints with curved titanium leaf spring brackets.",
+        "spokenLine": "Bolt heavy-duty curved titanium leaf springs directly into the sides of your pelvis and hip sockets.",
         "sfxCue": "Leaf spring flex"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 8.12,
         "visualAction": "Character dropping from a high crane onto concrete; springs flex and absorb 100 percent of shock.",
-        "spokenLine": "Absorb violent drop impacts and heavy loads without transmitting shock to your spine.",
+        "spokenLine": "Drop from a three-story crane onto solid concrete as the stacked steel blades flex deep to absorb every ounce of shock before it ever reaches your spine.",
         "sfxCue": "Spring tension thud"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 5.96,
         "visualAction": "Springs snapping back to neutral position with smooth hydraulic dampers.",
-        "spokenLine": "Springs return instantly to neutral to maintain perfect walking posture.",
+        "spokenLine": "Dual hydraulic dampers smoothly glide the springs back to neutral, locking your posture upright for your next stride.",
         "sfxCue": "Smooth lock click"
       }
     ],
     "title": "What if your hips had heavy-duty shock-absorbing leaf springs?",
     "scheduledTime": "08:00",
-    "slotName": "Morning"
+    "slotName": "Morning",
+    "audioVoiceoverPath": "audio/VID-055.mp3",
+    "renderedAt": "2026-12-17T07:25:39.707Z"
   },
   {
     "serialId": "VID-056",
