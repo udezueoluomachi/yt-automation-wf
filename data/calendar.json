@@ -2054,35 +2054,37 @@
     "serialId": "VID-058",
     "scheduledDate": "2026-11-20",
     "slot": 1,
-    "status": "PENDING",
+    "status": "DONE",
     "topic": "What if your fingers had built-in lock picking tension tools?",
-    "targetDurationSeconds": 28,
+    "targetDurationSeconds": 19.51,
     "clips": [
       {
         "clipIndex": 1,
-        "durationSeconds": 9,
+        "durationSeconds": 7.04,
         "visualAction": "Thumb and index finger deploying spring-loaded steel tension wrenches from internal slots.",
-        "spokenLine": "Conceal spring-loaded steel tension wrenches inside your thumb and finger joints.",
+        "spokenLine": "Conceal spring-loaded hardened steel tension blades and micro-rakes inside recessed titanium slots along your thumb and index finger bones.",
         "sfxCue": "Spring tension slide"
       },
       {
         "clipIndex": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 7.76,
         "visualAction": "Inserting fingers into a mechanical door lock; tension wrench turns cylinder smoothly.",
-        "spokenLine": "Apply exact rotational torque to lock cylinders while picking internal pins.",
+        "spokenLine": "Slide the precision blade into a jammed mechanical cylinder to apply steady rotational torque while your fingertip smoothly aligns every internal pin.",
         "sfxCue": "Lock torque click"
       },
       {
         "clipIndex": 3,
-        "durationSeconds": 9,
+        "durationSeconds": 4.71,
         "visualAction": "Tools snapping back flush into fingers with a waterproof seal latch.",
-        "spokenLine": "Completely invisible and undetectable during standard airport security scans.",
+        "spokenLine": "When the latch clicks open, the blades glide flush back inside your fingertips behind a watertight silicone seal.",
         "sfxCue": "Seal latch click"
       }
     ],
     "title": "What if your fingers had built-in lock picking tension tools?",
     "scheduledTime": "08:00",
-    "slotName": "Morning"
+    "slotName": "Morning",
+    "audioVoiceoverPath": "audio/VID-058.mp3",
+    "renderedAt": "2026-12-18T12:10:45.534Z"
   },
   {
     "serialId": "VID-059",
